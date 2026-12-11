@@ -31,7 +31,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="com.etsoo.ApiModel" Version="1.0.85" />
+    <PackageReference Include="com.etsoo.ApiModel" Version="1.0.87" />
   </ItemGroup>
 
 </Project>
